@@ -10,7 +10,7 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 export default defineConfig(({ command }) => ({
   // Caminho correto para o GitHub Pages
   base: command === 'build' ? '/azomega/' : '/',
-
+base: '/reastrant/',
   plugins: [
     react(),
     tailwindcss()
